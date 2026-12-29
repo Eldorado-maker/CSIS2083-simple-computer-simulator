@@ -1,0 +1,7 @@
+# Demonstrates INPUT, arithmetic and OUTPUT
+INPUT R1
+LOAD R2, 5
+ADD R3, R1, R2
+STORE 0, R3
+OUTPUT R3
+HALT
